@@ -1,8 +1,8 @@
 
-# Desert Golfing-inspired Web Clone (Working Title: DunePutt)
+# Duneputt
 
 ## North Star
-Build a browser-playable, minimalist 2D golf game inspired by “endless desert golf”:
+Build a browser-playable, minimalist 2D golf game (Duneputt):
 - One-screen-ish holes that scroll horizontally.
 - Drag to aim + set power, release to shoot.
 - Ball interacts with sandy terrain (high damping, weird roll/stop on slopes).

@@ -1,6 +1,6 @@
 # DunePutt
 
-A minimalist browser-playable 2D golf game inspired by endless desert golf. Original implementation with a distinct visual identity.
+A minimalist browser-playable 2D golf game with a distinct dune aesthetic. Original implementation with a unique visual identity.
 
 ## Playing
 
